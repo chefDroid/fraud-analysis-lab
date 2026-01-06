@@ -1,0 +1,9 @@
+From: "IRS Support" <sip:+18005551234@random-domain.net>
+To: <sip:+15556667777@provider.com>
+Contact: <sip:agent@voip-gateway.co>
+Via: SIP/2.0/UDP gw1.us-provider.net
+Via: SIP/2.0/UDP gw2.voip-transit.eu
+Via: SIP/2.0/UDP gw3.offshore-isp.ru
+Call-ID: 938274923874@random-domain.net
+Identity: eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCJ9...
+Verstat: TN-Validation-Failed
